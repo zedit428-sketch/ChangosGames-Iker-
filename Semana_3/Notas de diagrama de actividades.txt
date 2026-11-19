@@ -1,0 +1,20 @@
+Diagrama de actividades.
+
+Muestra que acciones ocurren, en qué orden y donde se decide un camino u otro.
+
+Se trabaja a partir del diagrama de casos de uso.
+
+Circulo negro es el inicio, el final es un circulo negro con bordeado solido, y el final del flujo es un circulo con una x en medio.
+
+
+Cada paso es un accion, que se muestran como rectángulo con esquinas redondeadas y un verbo en infinitivo. las flechas son el flujo de control que dicen que acción sigue.
+
+
+Los rombos son condicionales, cada salida lleva una guarda entre corchetes.		
+
+
+Cuando pasan cosas al mismo tiempo, se coloca una barra gruesa que divide el flujo. Otra barra los une y se sigue cuando todos terminaron.
+
+
+
+Las acciones se dividen en carriles que dividen el diagrama en columnas, una por el actor o el sistema.
