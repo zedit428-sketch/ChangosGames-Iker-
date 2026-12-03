@@ -1,0 +1,34 @@
+Diagrama de secuencia que muestra los eventos de principio a fin
+Muestra las etapas por las que pasa un objeto durante su vida.
+
+Se sacan los métodos y eventos y su atributo estado. Que mueve a la reserva de un estado a otro, con que condición y que hace el sistema
+
+
+
+Un evento es disparado por una señal o el paso del tiempo, su condición es cuando se permite y la acción es lo que hace el sistema.
+
+Un estado puede tener un comportamiento con lo que hace el objeto.
+
+Cambiar algo sin cambiar de estado.
+Es cuando se atiende el evento sin salir.
+
+
+Se pueden crear subestados, estados que ocurren dentro de otro estado.
+
+Un diagrama de estado es para las etapas de vida de un objeto.
+
+El diagrama de actividades tiene verbos.
+
+
+Buscar clases
+
+Listar estados
+
+Buscar eventos
+
+
+Unir con transiciones
+
+
+Agregar guardar y acciones.
+

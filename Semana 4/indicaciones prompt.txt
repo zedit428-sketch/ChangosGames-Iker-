@@ -1,0 +1,6 @@
+jjs HTML y css puro 
+ base de datos SQL
+PHP
+que organize los archivos para subirlos a GitHub y que el vps jale 
+
+Que registre los cambios y las tareas en bitácora.md

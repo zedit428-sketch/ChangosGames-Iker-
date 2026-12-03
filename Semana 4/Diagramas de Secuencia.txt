@@ -1,0 +1,12 @@
+Muestra como colaboran los objetos para cumplir un escenario. A quien, en que orden y con cuales datos.
+
+
+Los pasos de la tabla de casos de uso y se le mezcla las clases y sus métodos, enseña cada paso del escenario se vuelve uno o varios mensajes entre objetos de esas clases.
+
+
+Boundary: Por donde entra y por donde sale
+Control: Quien coordina
+Entity: Datos que se guardan
+
+
+Redacción del diagrama de secuencia
